@@ -1,6 +1,7 @@
 # rs\_mr\_rus_locale  
 Русская локализация для Real Scale Mass Recall  
 
+Страница проекта на VK: https://vk.ru/wall753088638_577  
 
 ## Описание проекта  
 
